@@ -24,7 +24,7 @@ export default function OrderModal({ demo, onClose }) {
     }\nPlease let us know the next steps!`
   );
 
-  const whatsappUrl = `https://wa.me/919876543210?text=${whatsappMessage}`;
+  const whatsappUrl = `https://wa.me/919447059363?text=${whatsappMessage}`;
 
   const handleSubmit = (e) => {
     e.preventDefault();
