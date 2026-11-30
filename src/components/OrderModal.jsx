@@ -42,13 +42,13 @@ export default function OrderModal({ demo, onClose }) {
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="relative w-full max-w-lg overflow-hidden rounded-3xl border border-[#E3D9CE] bg-[#F6F1EA] p-6 sm:p-8 shadow-2xl"
+        className="relative w-full max-w-lg overflow-hidden rounded-3xl border border-[#E3D9CE] bg-[#F4EFE6] p-6 sm:p-8 shadow-2xl"
       >
         <button
           type="button"
           onClick={onClose}
           aria-label="Close order modal"
-          className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full border border-[#E3D9CE] bg-white text-[#1A0B0D] transition-colors hover:bg-[#3D0C11] hover:text-[#F6F1EA]"
+          className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full border border-[#E3D9CE] bg-white text-[#1A0B0D] transition-colors hover:bg-[#4A1419] hover:text-[#F4EFE6]"
         >
           <X className="h-4 w-4" strokeWidth={1.5} />
         </button>
@@ -112,7 +112,7 @@ export default function OrderModal({ demo, onClose }) {
           </div>
 
           {submitted && (
-            <div className="flex items-center gap-2 rounded-xl border border-[#D4AF7A] bg-white p-3 text-xs text-[#3D0C11]">
+            <div className="flex items-center gap-2 rounded-xl border border-[#D4AF7A] bg-white p-3 text-xs text-[#4A1419]">
               <CheckCircle2 className="h-4 w-4 shrink-0 text-[#6E1B24]" strokeWidth={1.5} />
               <span>
                 Opening WhatsApp chat with Melcome Studio for <strong>{demo.title}</strong>...
@@ -123,7 +123,7 @@ export default function OrderModal({ demo, onClose }) {
           <div className="pt-2">
             <button
               type="submit"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#3D0C11] px-5 py-3.5 text-sm font-semibold text-[#F6F1EA] shadow-sm transition-all duration-300 hover:bg-[#6E1B24]"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#4A1419] px-5 py-3.5 text-sm font-semibold text-[#F4EFE6] shadow-sm transition-all duration-300 hover:bg-[#6E1B24]"
             >
               <MessageSquare className="h-4 w-4 text-[#D4AF7A]" strokeWidth={1.5} />
               <span>Continue on WhatsApp — {demo.price}</span>

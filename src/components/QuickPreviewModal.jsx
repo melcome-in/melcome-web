@@ -71,14 +71,14 @@ export default function QuickPreviewModal({
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="relative flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-3xl border border-[#E3D9CE] bg-[#F6F1EA] shadow-2xl lg:flex-row"
+        className="relative flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-3xl border border-[#E3D9CE] bg-[#F4EFE6] shadow-2xl lg:flex-row"
       >
         {/* Close Button */}
         <button
           type="button"
           onClick={onClose}
           aria-label="Close live preview modal"
-          className="absolute right-4 top-4 z-30 flex h-9 w-9 items-center justify-center rounded-full border border-[#E3D9CE] bg-white text-[#1A0B0D] shadow-sm transition-colors duration-300 hover:bg-[#3D0C11] hover:text-[#F6F1EA]"
+          className="absolute right-4 top-4 z-30 flex h-9 w-9 items-center justify-center rounded-full border border-[#E3D9CE] bg-white text-[#1A0B0D] shadow-sm transition-colors duration-300 hover:bg-[#4A1419] hover:text-[#F4EFE6]"
         >
           <X className="h-4 w-4" strokeWidth={1.5} />
         </button>
@@ -92,7 +92,7 @@ export default function QuickPreviewModal({
               onClick={() => setIsOpened(false)}
               className={`rounded-full px-3 py-1 text-[11px] font-medium transition-all duration-300 ${
                 !isOpened
-                  ? 'bg-[#3D0C11] text-[#F6F1EA]'
+                  ? 'bg-[#4A1419] text-[#F4EFE6]'
                   : 'text-[#8C6A6E] hover:text-[#1A0B0D]'
               }`}
             >
@@ -103,7 +103,7 @@ export default function QuickPreviewModal({
               onClick={() => setIsOpened(true)}
               className={`rounded-full px-3 py-1 text-[11px] font-medium transition-all duration-300 ${
                 isOpened
-                  ? 'bg-[#3D0C11] text-[#F6F1EA]'
+                  ? 'bg-[#4A1419] text-[#F4EFE6]'
                   : 'text-[#8C6A6E] hover:text-[#1A0B0D]'
               }`}
             >
@@ -124,7 +124,7 @@ export default function QuickPreviewModal({
               type="button"
               onClick={() => setIsMusicPlaying(!isMusicPlaying)}
               title={isMusicPlaying ? 'Mute ambient wedding audio' : 'Unmute ambient wedding audio'}
-              className="absolute right-3.5 top-8 z-30 flex h-7 w-7 items-center justify-center rounded-full border border-[#D4AF7A]/50 bg-[#3D0C11]/90 text-[#D4AF7A] shadow-sm transition-colors hover:bg-[#6E1B24]"
+              className="absolute right-3.5 top-8 z-30 flex h-7 w-7 items-center justify-center rounded-full border border-[#D4AF7A]/50 bg-[#4A1419]/90 text-[#D4AF7A] shadow-sm transition-colors hover:bg-[#6E1B24]"
             >
               {isMusicPlaying ? (
                 <Volume2 className="h-3.5 w-3.5" strokeWidth={1.5} />
@@ -134,19 +134,19 @@ export default function QuickPreviewModal({
             </button>
 
             {/* Phone Screen Scrollable Area */}
-            <div className="custom-scrollbar relative h-[480px] w-full overflow-y-auto overflow-x-hidden rounded-[30px] bg-[#3D0C11]">
+            <div className="custom-scrollbar relative h-[480px] w-full overflow-y-auto overflow-x-hidden rounded-[30px] bg-[#4A1419]">
               {!isOpened ? (
                 /* VIEW 1: WAX SEAL ENVELOPE COVER */
-                <div className="flex h-full flex-col items-center justify-between bg-[#3D0C11] px-5 py-10 text-center text-[#F6F1EA]">
+                <div className="flex h-full flex-col items-center justify-between bg-[#4A1419] px-5 py-10 text-center text-[#F4EFE6]">
                   <div className="pointer-events-none absolute inset-3 rounded-[22px] border border-[#D4AF7A]/35" />
                   <div className="mt-3">
                     <p className="text-[9px] uppercase tracking-[0.24em] text-[#D4AF7A]">
                       {activeDemo.themePalette.badgeText}
                     </p>
-                    <h4 className="mt-2 font-serif text-2xl font-semibold text-[#F6F1EA]">
+                    <h4 className="mt-2 font-serif text-2xl font-semibold text-[#F4EFE6]">
                       {activeDemo.coupleNames}
                     </h4>
-                    <p className="mt-1 text-[10px] tracking-[0.18em] text-[#F6F1EA]/75">
+                    <p className="mt-1 text-[10px] tracking-[0.18em] text-[#F4EFE6]/75">
                       {activeDemo.shortDate} • {activeDemo.city}
                     </p>
                   </div>
@@ -156,20 +156,20 @@ export default function QuickPreviewModal({
                     onClick={() => setIsOpened(true)}
                     className="group my-2 flex flex-col items-center focus:outline-none"
                   >
-                    <div className="flex h-24 w-24 items-center justify-center rounded-full border border-[#D4AF7A]/50 bg-[#F6F1EA] p-1.5 shadow-xl transition-transform duration-300 group-hover:scale-105">
+                    <div className="flex h-24 w-24 items-center justify-center rounded-full border border-[#D4AF7A]/50 bg-[#F4EFE6] p-1.5 shadow-xl transition-transform duration-300 group-hover:scale-105">
                       <img
                         src="./assets/wax-seal-icon.png"
                         alt="Tap Wax Seal"
                         className="h-full w-full object-contain"
                       />
                     </div>
-                    <span className="mt-3.5 inline-flex items-center gap-1.5 rounded-full border border-[#D4AF7A] bg-[#6E1B24] px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.15em] text-[#F6F1EA] transition-colors group-hover:bg-[#D4AF7A] group-hover:text-[#1A0B0D]">
+                    <span className="mt-3.5 inline-flex items-center gap-1.5 rounded-full border border-[#D4AF7A] bg-[#6E1B24] px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.15em] text-[#F4EFE6] transition-colors group-hover:bg-[#D4AF7A] group-hover:text-[#1A0B0D]">
                       <LockOpen className="h-3 w-3" strokeWidth={1.5} />
                       Tap Seal to Unfold
                     </span>
                   </button>
 
-                  <p className="font-serif text-xs italic text-[#F6F1EA]/75">
+                  <p className="font-serif text-xs italic text-[#F4EFE6]/75">
                     {activeDemo.storyQuote}
                   </p>
                 </div>
@@ -177,7 +177,7 @@ export default function QuickPreviewModal({
                 /* VIEW 2: OPENED SCROLLABLE WEDDING INVITATION WEBSITE */
                 <div
                   className={`min-h-full pb-6 ${
-                    isRoyalDark ? 'bg-[#2A070B] text-[#F6F1EA]' : 'bg-[#F6F1EA] text-[#1A0B0D]'
+                    isRoyalDark ? 'bg-[#2A070B] text-[#F4EFE6]' : 'bg-[#F4EFE6] text-[#1A0B0D]'
                   }`}
                 >
                   {/* Hero Cover Banner inside Phone */}
@@ -187,15 +187,15 @@ export default function QuickPreviewModal({
                       alt={activeDemo.coupleNames}
                       className="h-full w-full object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#3D0C11] via-[#3D0C11]/35 to-black/30" />
-                    <div className="absolute inset-x-0 bottom-3 px-4 text-center text-[#F6F1EA]">
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#4A1419] via-[#4A1419]/35 to-black/30" />
+                    <div className="absolute inset-x-0 bottom-3 px-4 text-center text-[#F4EFE6]">
                       <p className="text-[9px] uppercase tracking-[0.22em] text-[#D4AF7A]">
                         We Invite You To Celebrate
                       </p>
                       <h4 className="mt-0.5 font-serif text-2xl font-semibold">
                         {activeDemo.coupleNames}
                       </h4>
-                      <p className="text-[10px] tracking-[0.15em] text-[#F6F1EA]/85">
+                      <p className="text-[10px] tracking-[0.15em] text-[#F4EFE6]/85">
                         {activeDemo.date}
                       </p>
                     </div>
@@ -212,7 +212,7 @@ export default function QuickPreviewModal({
                     </div>
                     <p
                       className={`font-serif text-xs italic leading-relaxed ${
-                        isRoyalDark ? 'text-[#F6F1EA]/85' : 'text-[#6E1B24]'
+                        isRoyalDark ? 'text-[#F4EFE6]/85' : 'text-[#6E1B24]'
                       }`}
                     >
                       {activeDemo.storyQuote}
@@ -222,7 +222,7 @@ export default function QuickPreviewModal({
                     <div
                       className={`mt-3 grid grid-cols-4 gap-1.5 rounded-xl border p-2 text-center ${
                         isRoyalDark
-                          ? 'border-[#D4AF7A]/30 bg-[#3D0C11]'
+                          ? 'border-[#D4AF7A]/30 bg-[#4A1419]'
                           : 'border-[#E3D9CE] bg-white'
                       }`}
                     >
@@ -235,7 +235,7 @@ export default function QuickPreviewModal({
                         <div key={item.label}>
                           <p
                             className={`font-serif text-base font-bold leading-none ${
-                              isRoyalDark ? 'text-[#D4AF7A]' : 'text-[#3D0C11]'
+                              isRoyalDark ? 'text-[#D4AF7A]' : 'text-[#4A1419]'
                             }`}
                           >
                             {item.val}
@@ -259,7 +259,7 @@ export default function QuickPreviewModal({
                           key={idx}
                           className={`rounded-xl border p-2.5 text-left ${
                             isRoyalDark
-                              ? 'border-[#D4AF7A]/25 bg-[#3D0C11]'
+                              ? 'border-[#D4AF7A]/25 bg-[#4A1419]'
                               : 'border-[#E3D9CE] bg-white'
                           }`}
                         >
@@ -277,7 +277,7 @@ export default function QuickPreviewModal({
                           </div>
                           <p
                             className={`mt-1 flex items-center gap-1 text-[10px] ${
-                              isRoyalDark ? 'text-[#F6F1EA]/80' : 'text-[#8C6A6E]'
+                              isRoyalDark ? 'text-[#F4EFE6]/80' : 'text-[#8C6A6E]'
                             }`}
                           >
                             <MapPin className="h-3 w-3 shrink-0 text-[#D4AF7A]" strokeWidth={1.5} />
@@ -293,19 +293,19 @@ export default function QuickPreviewModal({
                     <div
                       className={`rounded-xl border p-3 ${
                         isRoyalDark
-                          ? 'border-[#D4AF7A]/30 bg-[#3D0C11]'
+                          ? 'border-[#D4AF7A]/30 bg-[#4A1419]'
                           : 'border-[#E3D9CE] bg-white'
                       }`}
                     >
                       <p
                         className={`font-serif text-sm font-bold text-center ${
-                          isRoyalDark ? 'text-[#F6F1EA]' : 'text-[#1A0B0D]'
+                          isRoyalDark ? 'text-[#F4EFE6]' : 'text-[#1A0B0D]'
                         }`}
                       >
                         Confirm Your Attendance
                       </p>
                       {rsvpSubmitted ? (
-                        <div className="mt-2 rounded-lg bg-[#F0E6E4] p-2.5 text-center text-[#3D0C11]">
+                        <div className="mt-2 rounded-lg bg-[#F0E6E4] p-2.5 text-center text-[#4A1419]">
                           <CheckCircle2
                             className="mx-auto h-4 w-4 text-[#6E1B24]"
                             strokeWidth={1.5}
@@ -324,13 +324,13 @@ export default function QuickPreviewModal({
                             value={guestName}
                             onChange={(e) => setGuestName(e.target.value)}
                             placeholder="Your Full Name"
-                            className="w-full rounded-lg border border-[#E3D9CE] bg-[#F6F1EA] px-2.5 py-1.5 text-[11px] text-[#1A0B0D] placeholder-[#8C6A6E] focus:border-[#6E1B24] focus:outline-none"
+                            className="w-full rounded-lg border border-[#E3D9CE] bg-[#F4EFE6] px-2.5 py-1.5 text-[11px] text-[#1A0B0D] placeholder-[#8C6A6E] focus:border-[#6E1B24] focus:outline-none"
                           />
                           <div className="flex gap-1.5">
                             <select
                               value={guestCount}
                               onChange={(e) => setGuestCount(e.target.value)}
-                              className="w-1/2 rounded-lg border border-[#E3D9CE] bg-[#F6F1EA] px-2 py-1.5 text-[10px] text-[#1A0B0D] focus:outline-none"
+                              className="w-1/2 rounded-lg border border-[#E3D9CE] bg-[#F4EFE6] px-2 py-1.5 text-[10px] text-[#1A0B0D] focus:outline-none"
                             >
                               <option>1 Guest</option>
                               <option>2 Guests</option>
@@ -338,7 +338,7 @@ export default function QuickPreviewModal({
                             </select>
                             <button
                               type="submit"
-                              className="w-1/2 rounded-lg bg-[#6E1B24] py-1.5 text-[10px] font-semibold text-[#F6F1EA] transition-colors hover:bg-[#3D0C11]"
+                              className="w-1/2 rounded-lg bg-[#6E1B24] py-1.5 text-[10px] font-semibold text-[#F4EFE6] transition-colors hover:bg-[#4A1419]"
                             >
                               Send RSVP
                             </button>
@@ -435,7 +435,7 @@ export default function QuickPreviewModal({
                     onClick={() => onSelectDemo(item)}
                     className={`rounded-lg border px-2.5 py-1 text-xs font-medium transition-all duration-200 ${
                       item.id === activeDemo.id
-                        ? 'border-[#3D0C11] bg-[#3D0C11] text-[#F6F1EA]'
+                        ? 'border-[#4A1419] bg-[#4A1419] text-[#F4EFE6]'
                         : 'border-[#E3D9CE] bg-white text-[#1A0B0D] hover:border-[#6E1B24]'
                     }`}
                   >
@@ -454,7 +454,7 @@ export default function QuickPreviewModal({
                 onClose();
                 onOrderDemo(activeDemo);
               }}
-              className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#3D0C11] px-5 py-3 text-sm font-semibold text-[#F6F1EA] shadow-sm transition-all duration-300 hover:bg-[#6E1B24]"
+              className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#4A1419] px-5 py-3 text-sm font-semibold text-[#F4EFE6] shadow-sm transition-all duration-300 hover:bg-[#6E1B24]"
             >
               <ShoppingBag className="h-4 w-4 text-[#D4AF7A]" strokeWidth={1.5} />
               <span>Customize &amp; Order ({activeDemo.price})</span>

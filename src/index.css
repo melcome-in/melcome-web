@@ -5,13 +5,13 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #F6F1EA;
+    background-color: #F4EFE6;
     color: #1A0B0D;
   }
 
   body {
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-    background-color: #F6F1EA;
+    background-color: #F4EFE6;
     color: #1A0B0D;
     overflow-x: hidden;
   }
@@ -27,7 +27,7 @@
 }
 
 .custom-scrollbar::-webkit-scrollbar-track {
-  background: #F6F1EA;
+  background: #F4EFE6;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {

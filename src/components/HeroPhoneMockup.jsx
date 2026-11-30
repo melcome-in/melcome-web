@@ -14,13 +14,13 @@ export default function HeroPhoneMockup() {
         className="pointer-events-none absolute -inset-4 sm:-inset-6 rounded-[40px] sm:rounded-[48px] opacity-60 blur-2xl"
         style={{
           background:
-            'radial-gradient(circle at 50% 45%, rgba(212, 175, 122, 0.25), rgba(61, 12, 17, 0.08) 70%, transparent 100%)',
+            'radial-gradient(circle at 50% 45%, rgba(212, 175, 122, 0.25), rgba(74, 20, 25, 0.08) 70%, transparent 100%)',
         }}
         aria-hidden="true"
       />
 
       {/* Realistic Smartphone Chassis */}
-      <div className="relative z-10 rounded-[34px] sm:rounded-[44px] border-[6px] sm:border-[8px] border-[#1A0B0D] bg-[#3D0C11] p-1 sm:p-1.5 shadow-phone ring-1 ring-[#D4AF7A]/30">
+      <div className="relative z-10 rounded-[34px] sm:rounded-[44px] border-[6px] sm:border-[8px] border-[#1A0B0D] bg-[#4A1419] p-1 sm:p-1.5 shadow-phone ring-1 ring-[#D4AF7A]/30">
         {/* Top Speaker Notch / Dynamic Island */}
         <div className="pointer-events-none absolute left-1/2 top-2 sm:top-3 z-30 flex -translate-x-1/2 items-center gap-1.5 sm:gap-2 rounded-full bg-[#1A0B0D] px-3 sm:px-4 py-0.5 sm:py-1">
           <span className="h-1 w-6 sm:h-1.5 sm:w-8 rounded-full bg-[#3A282A]" />
@@ -28,9 +28,9 @@ export default function HeroPhoneMockup() {
         </div>
 
         {/* Inner Phone Viewport */}
-        <div className="relative h-[390px] sm:h-[535px] w-full overflow-hidden rounded-[26px] sm:rounded-[34px] bg-[#3D0C11] p-2 sm:p-3 text-[#1A0B0D]">
+        <div className="relative h-[390px] sm:h-[535px] w-full overflow-hidden rounded-[26px] sm:rounded-[34px] bg-[#4A1419] p-2 sm:p-3 text-[#1A0B0D]">
           {/* Inner Silk Ivory Arch Card with Oxblood Wax Envelope Frame */}
-          <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-[20px] sm:rounded-[26px] border border-[#D4AF7A]/40 bg-[#F6F1EA] px-3 py-4 sm:px-4 sm:py-6 text-center shadow-inner">
+          <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-[20px] sm:rounded-[26px] border border-[#D4AF7A]/40 bg-[#F4EFE6] px-3 py-4 sm:px-4 sm:py-6 text-center shadow-inner">
             {/* Decorative Inner 1px Hairline Border */}
             <div className="pointer-events-none absolute inset-1.5 sm:inset-2 rounded-[16px] sm:rounded-[20px] border border-[#E3D9CE]" />
 
@@ -61,9 +61,9 @@ export default function HeroPhoneMockup() {
                   alt="Couple holding hands with deep burgundy roses"
                   className="h-full w-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#3D0C11]/45 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#4A1419]/45 via-transparent to-transparent" />
                 <div className="absolute bottom-1 sm:bottom-1.5 inset-x-0 text-center">
-                  <span className="rounded-full bg-[#3D0C11]/85 px-2 sm:px-2.5 py-0.5 text-[7.5px] sm:text-[9px] font-medium uppercase tracking-[0.16em] sm:tracking-[0.18em] text-[#F6F1EA]">
+                  <span className="rounded-full bg-[#4A1419]/85 px-2 sm:px-2.5 py-0.5 text-[7.5px] sm:text-[9px] font-medium uppercase tracking-[0.16em] sm:tracking-[0.18em] text-[#F4EFE6]">
                     28 • 11 • 2026
                   </span>
                 </div>
@@ -97,10 +97,10 @@ export default function HeroPhoneMockup() {
                   </span>
                 </div>
                 <div className="grid grid-cols-2 gap-1 sm:gap-1.5">
-                  <span className="rounded-md sm:rounded-lg bg-[#3D0C11] py-1 sm:py-1.5 text-[8px] sm:text-[10px] font-medium text-[#F6F1EA]">
+                  <span className="rounded-md sm:rounded-lg bg-[#4A1419] py-1 sm:py-1.5 text-[8px] sm:text-[10px] font-medium text-[#F4EFE6]">
                     Joyfully Attending
                   </span>
-                  <span className="inline-flex items-center justify-center gap-0.5 sm:gap-1 rounded-md sm:rounded-lg border border-[#E3D9CE] bg-[#F6F1EA] py-1 sm:py-1.5 text-[8px] sm:text-[10px] font-medium text-[#6E1B24]">
+                  <span className="inline-flex items-center justify-center gap-0.5 sm:gap-1 rounded-md sm:rounded-lg border border-[#E3D9CE] bg-[#F4EFE6] py-1 sm:py-1.5 text-[8px] sm:text-[10px] font-medium text-[#6E1B24]">
                     <MapPin className="h-2 w-2 sm:h-2.5 sm:w-2.5" strokeWidth={1.5} />
                     Venue Map
                   </span>

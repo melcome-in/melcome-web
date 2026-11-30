@@ -7,9 +7,9 @@ export default {
   theme: {
     extend: {
       colors: {
-        ivory: '#F6F1EA',
+        ivory: '#F4EFE6',
         parchment: '#E3D9CE',
-        oxblood: '#3D0C11',
+        oxblood: '#4A1419',
         maroon: '#6E1B24',
         champagne: '#D4AF7A',
         espresso: '#1A0B0D',
@@ -21,9 +21,9 @@ export default {
         sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
       },
       boxShadow: {
-        'editorial': '0 20px 50px -15px rgba(61, 12, 17, 0.08)',
-        'editorial-hover': '0 25px 60px -15px rgba(61, 12, 17, 0.14)',
-        'phone': '0 30px 70px -15px rgba(26, 11, 13, 0.22), 0 10px 25px -10px rgba(61, 12, 17, 0.15)',
+        'editorial': '0 20px 50px -15px rgba(74, 20, 25, 0.08)',
+        'editorial-hover': '0 25px 60px -15px rgba(74, 20, 25, 0.14)',
+        'phone': '0 30px 70px -15px rgba(26, 11, 13, 0.22), 0 10px 25px -10px rgba(74, 20, 25, 0.15)',
       }
     },
   },

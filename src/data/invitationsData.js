@@ -16,8 +16,8 @@ export const INVITATION_DEMOS = [
     image: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=85',
     secondaryImage: './assets/editorial-couple.jpg',
     themePalette: {
-      coverBg: '#3D0C11',
-      cardBg: '#F6F1EA',
+      coverBg: '#4A1419',
+      cardBg: '#F4EFE6',
       accent: '#D4AF7A',
       highlight: '#6E1B24',
       badgeText: 'South Indian Heritage',
@@ -46,8 +46,8 @@ export const INVITATION_DEMOS = [
     image: './assets/editorial-couple.jpg',
     secondaryImage: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85',
     themePalette: {
-      coverBg: '#3D0C11',
-      cardBg: '#F6F1EA',
+      coverBg: '#4A1419',
+      cardBg: '#F4EFE6',
       accent: '#6E1B24',
       highlight: '#D4AF7A',
       badgeText: 'Heirloom Wax-Seal Edition',
@@ -77,9 +77,9 @@ export const INVITATION_DEMOS = [
     secondaryImage: './assets/editorial-couple.jpg',
     themePalette: {
       coverBg: '#2A070B',
-      cardBg: '#3D0C11',
+      cardBg: '#4A1419',
       accent: '#D4AF7A',
-      highlight: '#F6F1EA',
+      highlight: '#F4EFE6',
       badgeText: 'Royal Palace Suite',
     },
     events: [
@@ -106,8 +106,8 @@ export const INVITATION_DEMOS = [
     image: 'https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=900&q=85',
     secondaryImage: './assets/editorial-couple.jpg',
     themePalette: {
-      coverBg: '#3D0C11',
-      cardBg: '#F6F1EA',
+      coverBg: '#4A1419',
+      cardBg: '#F4EFE6',
       accent: '#D4AF7A',
       highlight: '#6E1B24',
       badgeText: 'Kasavu Gold & Silk Ivory',
@@ -136,7 +136,7 @@ export const INVITATION_DEMOS = [
     image: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85',
     secondaryImage: './assets/editorial-couple.jpg',
     themePalette: {
-      coverBg: '#3D0C11',
+      coverBg: '#4A1419',
       cardBg: '#FFFFFF',
       accent: '#6E1B24',
       highlight: '#D4AF7A',
@@ -167,8 +167,8 @@ export const INVITATION_DEMOS = [
     secondaryImage: './assets/editorial-couple.jpg',
     themePalette: {
       coverBg: '#6E1B24',
-      cardBg: '#F6F1EA',
-      accent: '#3D0C11',
+      cardBg: '#F4EFE6',
+      accent: '#4A1419',
       highlight: '#D4AF7A',
       badgeText: 'Classic Stationery Layout',
     },

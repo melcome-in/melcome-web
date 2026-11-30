@@ -284,11 +284,11 @@ export default function App() {
   };
 
   return (
-    <div ref={mainRef} className="min-h-screen bg-[#F6F1EA] text-[#1A0B0D] overflow-x-hidden">
+    <div ref={mainRef} className="min-h-screen bg-[#F4EFE6] text-[#1A0B0D] overflow-x-hidden">
       {/* =====================================================================
           A. STICKY NAVIGATION BAR
       ====================================================================== */}
-      <header className="sticky top-0 z-40 w-full border-b border-[#E3D9CE] bg-[#F6F1EA]/90 backdrop-blur-md">
+      <header className="sticky top-0 z-40 w-full border-b border-[#E3D9CE] bg-[#F4EFE6]/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
           {/* Left: Official Horizontal Lockup — Circular Wax-Seal Emblem + MELCOME Logotype */}
           <a
@@ -321,12 +321,12 @@ export default function App() {
             ))}
           </nav>
 
-          {/* Right: Primary CTA Button (Explore Demos in #3D0C11 Oxblood Wax with #F6F1EA text, hover #6E1B24) */}
+          {/* Right: Primary CTA Button (Explore Demos in #4A1419 Oxblood Wax with #F4EFE6 text, hover #6E1B24) */}
           <div className="hidden md:flex items-center gap-3">
             <button
               type="button"
               onClick={() => scrollToSection('collection')}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#3D0C11] px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#F6F1EA] shadow-sm transition-all duration-300 hover:bg-[#6E1B24] focus:outline-none focus:ring-2 focus:ring-[#3D0C11]/30"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#4A1419] px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#F4EFE6] shadow-sm transition-all duration-300 hover:bg-[#6E1B24] focus:outline-none focus:ring-2 focus:ring-[#4A1419]/30"
             >
               <span>Explore Demos</span>
               <ArrowRight className="h-3.5 w-3.5 text-[#D4AF7A]" strokeWidth={1.5} />
@@ -351,7 +351,7 @@ export default function App() {
 
         {/* Responsive Mobile Dropdown Menu */}
         {mobileMenuOpen && (
-          <div className="border-t border-[#E3D9CE] bg-[#F6F1EA] px-4 pt-3 pb-5 md:hidden">
+          <div className="border-t border-[#E3D9CE] bg-[#F4EFE6] px-4 pt-3 pb-5 md:hidden">
             <nav className="flex flex-col space-y-2" aria-label="Mobile Navigation">
               {[
                 { label: 'Collection', target: 'collection' },
@@ -373,7 +373,7 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => scrollToSection('collection')}
-                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#3D0C11] px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#F6F1EA] transition-all duration-300 hover:bg-[#6E1B24]"
+                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#4A1419] px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#F4EFE6] transition-all duration-300 hover:bg-[#6E1B24]"
                 >
                   <span>Explore Demos</span>
                   <ArrowRight className="h-3.5 w-3.5 text-[#D4AF7A]" strokeWidth={1.5} />
@@ -433,7 +433,7 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => scrollToSection('collection')}
-                    className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#3D0C11] px-7 py-3.5 sm:py-4 text-sm font-semibold text-[#F6F1EA] shadow-editorial transition-all duration-300 hover:bg-[#6E1B24] focus:outline-none focus:ring-2 focus:ring-[#3D0C11]/30"
+                    className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#4A1419] px-7 py-3.5 sm:py-4 text-sm font-semibold text-[#F4EFE6] shadow-editorial transition-all duration-300 hover:bg-[#6E1B24] focus:outline-none focus:ring-2 focus:ring-[#4A1419]/30"
                   >
                     <span>Browse Designs</span>
                     <ArrowRight className="h-4 w-4 text-[#D4AF7A]" strokeWidth={1.5} />
@@ -497,7 +497,7 @@ export default function App() {
                       {/* Compact Circular Badge with Icon & Step Number Pill */}
                       <div className="relative z-10 flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full border border-[#E3D9CE] bg-white text-[#6E1B24] shadow-sm">
                         <StepIcon className="h-4 w-4 sm:h-5 sm:w-5" strokeWidth={1.5} />
-                        <span className="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#3D0C11] font-serif text-[10px] font-bold text-[#F6F1EA]">
+                        <span className="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#4A1419] font-serif text-[10px] font-bold text-[#F4EFE6]">
                           {step.number}
                         </span>
                       </div>
@@ -551,8 +551,8 @@ export default function App() {
                       onClick={() => setSelectedCategory(category)}
                       className={`rounded-xl px-4 py-2 text-xs font-semibold transition-all duration-300 ${
                         active
-                          ? 'bg-[#3D0C11] text-[#F6F1EA] shadow-sm'
-                          : 'text-[#8C6A6E] hover:bg-[#F6F1EA] hover:text-[#1A0B0D]'
+                          ? 'bg-[#4A1419] text-[#F4EFE6] shadow-sm'
+                          : 'text-[#8C6A6E] hover:bg-[#F4EFE6] hover:text-[#1A0B0D]'
                       }`}
                     >
                       {category}
@@ -669,7 +669,7 @@ export default function App() {
                         </p>
                         <p className="text-xs text-[#8C6A6E]">{review.location}</p>
                       </div>
-                      <span className="rounded-full border border-[#E3D9CE] bg-[#F6F1EA] px-3 py-1 text-[11px] font-medium text-[#6E1B24]">
+                      <span className="rounded-full border border-[#E3D9CE] bg-[#F4EFE6] px-3 py-1 text-[11px] font-medium text-[#6E1B24]">
                         {review.theme}
                       </span>
                     </div>
@@ -695,7 +695,7 @@ export default function App() {
                       onClick={() => scrollToReviewSlide(idx)}
                       className={`h-2 rounded-full transition-all duration-300 ${
                         isActive
-                          ? 'w-6 bg-[#3D0C11]'
+                          ? 'w-6 bg-[#4A1419]'
                           : 'w-2 bg-[#E3D9CE] hover:bg-[#8C6A6E]'
                       }`}
                     />
@@ -736,7 +736,7 @@ export default function App() {
                         </p>
                         <p className="text-xs text-[#8C6A6E]">{review.location}</p>
                       </div>
-                      <span className="rounded-full border border-[#E3D9CE] bg-[#F6F1EA] px-3 py-1 text-[11px] font-medium text-[#6E1B24]">
+                      <span className="rounded-full border border-[#E3D9CE] bg-[#F4EFE6] px-3 py-1 text-[11px] font-medium text-[#6E1B24]">
                         {review.theme}
                       </span>
                     </div>
@@ -750,10 +750,10 @@ export default function App() {
 
       {/* =====================================================================
           G. FOOTER (CLEAN, MINIMAL & MOBILE-FRIENDLY)
-          Full-bleed Oxblood Wax (#3D0C11) background with Silk Ivory (#F6F1EA)
+          Full-bleed Oxblood Wax (#4A1419) background with Silk Ivory (#F4EFE6)
           and Champagne Gold (#D4AF7A) accents.
       ====================================================================== */}
-      <footer className="border-t border-[#D4AF7A]/25 bg-[#3D0C11] text-[#F6F1EA]">
+      <footer className="border-t border-[#D4AF7A]/25 bg-[#4A1419] text-[#F4EFE6]">
         <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
           <div className="flex flex-col items-center text-center md:flex-row md:justify-between md:text-left gap-6 pb-8 border-b border-[#D4AF7A]/20">
             {/* Left: Logo & Tagline */}
@@ -769,7 +769,7 @@ export default function App() {
 
             {/* Center: Single-Row Quick Links */}
             <nav
-              className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs sm:text-sm text-[#F6F1EA]/85"
+              className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs sm:text-sm text-[#F4EFE6]/85"
               aria-label="Footer Navigation"
             >
               {[
@@ -804,7 +804,7 @@ export default function App() {
                 href="https://instagram.com/melcome.in"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-[#D4AF7A]/35 bg-[#6E1B24]/40 px-4 py-2.5 text-xs font-medium text-[#F6F1EA] transition-all duration-300 hover:border-[#D4AF7A] hover:bg-[#6E1B24]"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-[#D4AF7A]/35 bg-[#6E1B24]/40 px-4 py-2.5 text-xs font-medium text-[#F4EFE6] transition-all duration-300 hover:border-[#D4AF7A] hover:bg-[#6E1B24]"
               >
                 <Instagram className="h-3.5 w-3.5 text-[#D4AF7A]" strokeWidth={1.5} />
                 <span>@melcome.in</span>
@@ -813,7 +813,7 @@ export default function App() {
           </div>
 
           {/* Bottom Copyright */}
-          <div className="mt-6 text-center text-xs text-[#F6F1EA]/65">
+          <div className="mt-6 text-center text-xs text-[#F4EFE6]/65">
             <p>© 2026 Melcome. All rights reserved.</p>
           </div>
         </div>
